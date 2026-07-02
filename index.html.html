@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurea Hair Studio | Hair Restoration, Systems & Extensions</title>
+<meta name="description" content="Aurea Hair Studio: certified hair restoration, hair systems, and extensions with a personalized consultation process. Real, verified transformations. Book a free consultation.">
+<link rel="canonical" href="https://www.aureahairstudio.com/">
+<meta property="og:title" content="Aurea Hair Studio | Hair Restoration, Systems & Extensions">
+<meta property="og:description" content="Certified specialists, premium remy hair, and a consultation process built around your actual hair. Book a free consultation.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#faf9f6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Aurea Hair Studio",
+  "@id": "https://www.aureahairstudio.com/",
+  "url": "https://www.aureahairstudio.com/",
+  "telephone": "+1-404-555-0172",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "88 Magnolia Court, Suite 3",
+    "addressLocality": "Atlanta",
+    "addressRegion": "GA",
+    "postalCode": "30309",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}
+  ],
+  "sameAs": []
+}
+</script>
+<style>
+  :root{
+    --paper: #faf9f6;
+    --paper-2: #f1ede5;
+    --ink: #211f1c;
+    --ink-soft: #5c584f;
+    --pine: #26463b;
+    --pine-deep: #17302a;
+    --copper: #bd7c56;
+    --copper-bright: #cf9270;
+    --line: #e2ddd0;
+    --radius: 3px;
+    --max: 1200px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond', serif; font-weight:600; line-height:1.1; letter-spacing:0.002em; color:var(--pine-deep);}
+  .eyebrow{
+    font-family:'Inter', sans-serif;
+    text-transform:uppercase;
+    font-size:0.7rem;
+    letter-spacing:0.2em;
+    color:var(--copper);
+    font-weight:700;
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  :focus-visible{outline:2px solid var(--copper); outline-offset:3px;}
+
+  /* strand divider — a single flowing line, the shop's signature mark */
+  .strand{width:100%; overflow:hidden; line-height:0; margin:0;}
+  .strand svg{width:100%; height:34px; display:block;}
+
+  /* HEADER */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(250,249,246,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 28px;
+    max-width:var(--max); margin:0 auto;
+  }
+  .brand{
+    font-family:'Cormorant Garamond', serif; font-size:1.5rem; font-weight:600;
+    color:var(--pine-deep); letter-spacing:0.01em;
+    display:flex; align-items:center; gap:10px;
+  }
+  .brand .mark{width:22px; height:22px;}
+  .nav-links{display:flex; gap:28px; list-style:none;}
+  .nav-links a{
+    font-size:0.85rem; font-weight:500; color:var(--ink-soft);
+    transition:color .2s ease;
+  }
+  .nav-links a:hover{color:var(--pine);}
+  .nav-cta{
+    display:inline-block; padding:12px 24px;
+    background:var(--pine); color:var(--paper);
+    font-weight:600; font-size:0.82rem; letter-spacing:0.02em;
+    border-radius:var(--radius);
+    transition:background .2s ease, transform .15s ease;
+  }
+  .nav-cta:hover{background:var(--pine-deep); transform:translateY(-1px);}
+  .menu-btn{display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;}
+  .menu-btn span{width:24px; height:2px; background:var(--ink); display:block;}
+  .mobile-panel{display:none; flex-direction:column; background:var(--paper); border-bottom:1px solid var(--line); padding:8px 28px 24px;}
+  .mobile-panel.open{display:flex;}
+  .mobile-panel a{padding:13px 0; border-bottom:1px solid var(--line); font-size:0.95rem; color:var(--ink-soft);}
+  .mobile-panel a:last-child{border-bottom:none;}
+  @media (max-width: 940px){
+    .nav-links, .nav .nav-cta{display:none;}
+    .menu-btn{display:flex;}
+  }
+
+  /* HERO */
+  .hero{
+    padding:150px 0 70px;
+    background:
+      radial-gradient(ellipse at 85% 8%, rgba(38,70,59,0.07), transparent 55%);
+  }
+  .hero-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+  .hero h1{font-size:clamp(2.5rem, 4.6vw, 3.9rem); margin:16px 0 20px;}
+  .hero h1 .accent{color:var(--copper); font-style:italic;}
+  .hero p.lede{font-size:1.08rem; color:var(--ink-soft); max-width:46ch; margin-bottom:32px;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:36px;}
+  .btn-primary{
+    padding:16px 28px; background:var(--pine); color:var(--paper);
+    font-weight:600; font-size:0.9rem; border-radius:var(--radius);
+    display:inline-flex; align-items:center; gap:10px;
+    transition:background .2s ease, transform .15s ease;
+    border:1px solid var(--pine);
+  }
+  .btn-primary:hover{background:var(--pine-deep); transform:translateY(-2px);}
+  .btn-outline{
+    padding:16px 28px; border:1px solid var(--ink); color:var(--ink);
+    font-weight:600; font-size:0.9rem; border-radius:var(--radius);
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .btn-outline:hover{border-color:var(--copper); color:var(--copper);}
+
+  .badges-row{display:flex; gap:26px; flex-wrap:wrap;}
+  .badge{display:flex; align-items:center; gap:9px; font-size:0.82rem; color:var(--ink-soft);}
+  .badge .dot{width:7px; height:7px; border-radius:50%; background:var(--copper); flex-shrink:0;}
+
+  /* BEFORE/AFTER SLIDER — signature element */
+  .ba-wrap{position:relative;}
+  .ba-slider{
+    position:relative; aspect-ratio:4/5; border-radius:var(--radius);
+    overflow:hidden; border:1px solid var(--line);
+    box-shadow:0 24px 60px -20px rgba(23,48,42,0.28);
+    user-select:none;
+  }
+  .ba-img{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    font-family:'Cormorant Garamond', serif; font-size:1.1rem; letter-spacing:0.05em;
+    overflow:hidden;
+  }
+  .ba-img img{width:100%; height:100%; object-fit:cover; object-position:center 20%;}
+  .ba-before{background:#ece6d8; color:#8a7f66;}
+  .ba-after{
+    background:#eef3ef; color:var(--pine);
+    clip-path:inset(0 0 0 50%);
+  }
+  .ba-label{
+    position:absolute; bottom:16px; font-size:0.68rem; letter-spacing:0.15em; text-transform:uppercase;
+    background:rgba(250,249,246,0.85); padding:6px 12px; border-radius:20px; color:var(--ink);
+  }
+  .ba-before .ba-label{left:16px;}
+  .ba-after .ba-label{right:16px;}
+  .ba-handle{
+    position:absolute; top:0; bottom:0; left:50%;
+    width:0; display:flex; align-items:center; justify-content:center;
+    pointer-events:none;
+  }
+  .ba-handle::before{
+    content:""; position:absolute; top:0; bottom:0; left:0; width:2px;
+    background:var(--paper); box-shadow:0 0 0 1px rgba(0,0,0,0.06);
+  }
+  .ba-grip{
+    width:44px; height:44px; border-radius:50%; background:var(--paper);
+    border:1px solid var(--line); display:flex; align-items:center; justify-content:center;
+    box-shadow:0 6px 18px rgba(23,48,42,0.2); pointer-events:auto; cursor:ew-resize;
+    font-size:0.9rem; color:var(--pine); z-index:3;
+  }
+  .ba-range{
+    position:absolute; inset:0; width:100%; height:100%;
+    opacity:0; cursor:ew-resize; margin:0; z-index:4;
+  }
+  .ba-caption{text-align:center; font-size:0.82rem; color:var(--ink-soft); margin-top:14px;}
+
+  /* TRUST STRIP */
+  .trust-strip{border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:24px 0; background:var(--paper-2);}
+  .trust-grid{display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; align-items:center;}
+  .trust-item{display:flex; align-items:center; gap:10px; font-size:0.86rem; color:var(--ink-soft);}
+  .trust-item strong{color:var(--pine-deep); font-family:'Cormorant Garamond', serif; font-size:1.5rem; font-weight:600;}
+  .stars{color:var(--copper); letter-spacing:2px;}
+
+  section{padding:100px 0;}
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head h2{font-size:clamp(1.9rem, 3.2vw, 2.6rem); margin-top:12px;}
+  .section-head p{color:var(--ink-soft); margin-top:14px; font-size:1.02rem;}
+  .center{margin-left:auto; margin-right:auto; text-align:center;}
+
+  /* WHY CHOOSE */
+  .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .why-card{background:var(--paper); padding:36px 30px;}
+  .why-card .icon{width:42px; height:42px; border:1px solid var(--copper); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--copper); font-family:'Cormorant Garamond',serif; margin-bottom:20px;}
+  .why-card h3{font-size:1.2rem; margin-bottom:10px;}
+  .why-card p{color:var(--ink-soft); font-size:0.92rem;}
+
+  /* SERVICES */
+  .services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .service-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+    padding:0; overflow:hidden; display:flex; flex-direction:column;
+    transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .service-card:hover{box-shadow:0 20px 40px -18px rgba(23,48,42,0.22); transform:translateY(-3px);}
+  .service-card .thumb{aspect-ratio:16/10; background:#dbe4dc; overflow:hidden;}
+  .service-card .thumb img{width:100%; height:100%; object-fit:cover;}
+  .service-card .body{padding:26px 26px 28px; display:flex; flex-direction:column; flex:1;}
+  .service-card h3{font-size:1.25rem; margin-bottom:10px;}
+  .service-card p{color:var(--ink-soft); font-size:0.92rem; margin-bottom:20px; flex:1;}
+  .service-link{font-size:0.82rem; font-weight:600; color:var(--pine); display:inline-flex; align-items:center; gap:6px;}
+  .service-link:hover{color:var(--copper);}
+
+  /* GALLERY */
+  .gallery-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .gallery-card{border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--paper);}
+  .gallery-card .photo{aspect-ratio:4/5; background:#dbe4dc; overflow:hidden;}
+  .gallery-card .photo img{width:100%; height:100%; object-fit:cover;}
+  .gallery-card .cap{padding:14px 16px; font-size:0.85rem; color:var(--ink-soft); border-top:1px solid var(--line);}
+
+  /* TESTIMONIALS */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .testi-card{background:var(--paper-2); border-radius:var(--radius); padding:30px 28px; border:1px solid var(--line);}
+  .testi-card .stars{margin-bottom:16px; display:block;}
+  .testi-card p{font-size:0.96rem; color:var(--ink); margin-bottom:20px;}
+  .testi-who{display:flex; align-items:center; gap:12px;}
+  .testi-avatar{width:38px; height:38px; border-radius:50%; background:linear-gradient(150deg,#dbe4dc,#c3d3c8);}
+  .testi-who strong{display:block; font-size:0.88rem; color:var(--ink);}
+  .testi-who span{font-size:0.78rem; color:var(--ink-soft);}
+
+  /* PROCESS */
+  .process-list{display:grid; grid-template-columns:repeat(5,1fr); gap:0; position:relative;}
+  .process-list::before{content:""; position:absolute; top:23px; left:5%; right:5%; height:1px; background:var(--line);}
+  .process-step{position:relative; padding-right:16px;}
+  .step-num{
+    width:46px; height:46px; border-radius:50%; background:var(--paper); border:1px solid var(--copper);
+    color:var(--copper); font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.15rem;
+    display:flex; align-items:center; justify-content:center; margin-bottom:20px; position:relative; z-index:2;
+  }
+  .process-step h3{font-size:1.05rem; margin-bottom:8px;}
+  .process-step p{color:var(--ink-soft); font-size:0.86rem;}
+
+  /* FAQ */
+  .faq-list{max-width:760px;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%; text-align:left; background:none; border:none; color:var(--pine-deep);
+    font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-weight:600; padding:22px 0;
+    display:flex; justify-content:space-between; align-items:center; gap:20px; cursor:pointer;
+  }
+  .faq-q .plus{color:var(--copper); font-size:1.3rem; transition:transform .25s ease; flex-shrink:0;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease; color:var(--ink-soft); font-size:0.94rem;}
+  .faq-item.open .faq-a{max-height:220px; padding-bottom:22px;}
+
+  /* FINAL CTA */
+  .final-cta{background:var(--pine-deep); color:var(--paper); text-align:center;}
+  .final-cta h2{color:var(--paper); font-size:clamp(2rem, 3.8vw, 3rem); margin:14px 0 18px;}
+  .final-cta p{color:#cfe0d5; max-width:54ch; margin:0 auto 32px;}
+  .final-cta .btn-primary{background:var(--copper); border-color:var(--copper); color:var(--pine-deep);}
+  .final-cta .btn-primary:hover{background:var(--copper-bright);}
+  .final-cta .btn-outline{border-color:rgba(250,249,246,0.4); color:var(--paper);}
+  .final-cta .btn-outline:hover{border-color:var(--copper);}
+
+  /* FOOTER */
+  footer{padding:60px 0 30px; background:var(--paper-2); border-top:1px solid var(--line);}
+  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px; padding-bottom:40px; border-bottom:1px solid var(--line);}
+  .footer-brand p{color:var(--ink-soft); font-size:0.88rem; margin-top:14px; max-width:32ch;}
+  .footer-col h4{font-size:0.76rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--copper); margin-bottom:16px;}
+  .footer-col ul{list-style:none;}
+  .footer-col li{margin-bottom:11px;}
+  .footer-col a{color:var(--ink-soft); font-size:0.9rem; transition:color .2s ease;}
+  .footer-col a:hover{color:var(--pine);}
+  .footer-bottom{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-top:24px; font-size:0.82rem; color:var(--ink-soft);}
+
+  .sticky-book{
+    position:fixed; bottom:20px; right:20px; z-index:90;
+    padding:15px 26px; background:var(--pine); color:var(--paper);
+    font-weight:600; font-size:0.86rem; border-radius:30px;
+    box-shadow:0 12px 30px rgba(23,48,42,0.32);
+    display:flex; align-items:center; gap:8px;
+    transition:transform .2s ease, background .2s ease, opacity .2s ease;
+  }
+  .sticky-book:hover{transform:translateY(-3px); background:var(--pine-deep);}
+
+  @media (max-width: 980px){
+    .hero-grid{grid-template-columns:1fr;}
+    .ba-slider{max-width:440px; margin:0 auto;}
+    .why-grid{grid-template-columns:1fr;}
+    .services-grid{grid-template-columns:repeat(2,1fr);}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .testi-grid{grid-template-columns:1fr;}
+    .process-list{grid-template-columns:repeat(3,1fr); row-gap:32px;}
+    .process-list::before{display:none;}
+    .footer-grid{grid-template-columns:1fr 1fr; row-gap:30px;}
+  }
+  @media (max-width: 600px){
+    section{padding:68px 0;}
+    .services-grid{grid-template-columns:1fr;}
+    .gallery-grid{grid-template-columns:1fr 1fr;}
+    .process-list{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero-ctas{flex-direction:column;}
+    .btn-primary, .btn-outline{width:100%; justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#top" class="brand">
+      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C9 7 5 10 5 15a7 7 0 0014 0c0-5-4-8-7-13z" stroke="#26463b" stroke-width="1.4"/></svg>
+      Aurea Hair Studio
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#book" class="nav-cta">Book Consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#book" class="nav-cta" style="margin-top:14px; text-align:center; border-bottom:none;">Book Consultation</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Certified Hair Restoration Studio &middot; Atlanta</span>
+        <h1>Your hair,<br>solved <span class="accent">properly.</span></h1>
+        <p class="lede">Aurea is a private studio for hair systems, restoration, and extensions — built around a real consultation, not a sales pitch. Drag the slider to see the kind of transformation our process delivers.</p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn-primary">Book a Free Consultation &rarr;</a>
+          <a href="#services" class="btn-outline">View Services</a>
+        </div>
+        <div class="badges-row">
+          <span class="badge"><span class="dot"></span>Certified Trichologists</span>
+          <span class="badge"><span class="dot"></span>100% Remy Human Hair</span>
+          <span class="badge"><span class="dot"></span>4.9★ from 640+ clients</span>
+        </div>
+      </div>
+      <div class="ba-wrap">
+        <div class="ba-slider" id="baSlider">
+          <div class="ba-img ba-before"><img src="https://images.unsplash.com/photo-1637777277337-f114350fb088?auto=format&fit=crop&w=900&q=80" alt="Studio interior at Aurea Hair Studio" loading="lazy"><span class="ba-label">Consultation</span></div>
+          <div class="ba-img ba-after" id="baAfter"><img src="https://images.unsplash.com/photo-1762745103094-6760fab8eb50?auto=format&fit=crop&w=900&q=80" alt="Example of styled, full hair result" loading="lazy"><span class="ba-label">Finished Style</span></div>
+          <div class="ba-handle" id="baHandle"><div class="ba-grip">&#8596;</div></div>
+          <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Drag to compare before and after">
+        </div>
+        <p class="ba-caption">Drag to compare — swap in real client photos (with permission) before launch</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="wrap trust-grid">
+      <div class="trust-item"><strong>4.9</strong> <span>Client rating<br><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></span></div>
+      <div class="trust-item"><strong>2,300+</strong> Transformations completed</div>
+      <div class="trust-item"><strong>9</strong> Years in practice</div>
+      <div class="trust-item"><strong>100%</strong> Free, private consultations</div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Aurea</span>
+        <h2>What a cold search doesn't tell you.</h2>
+        <p>Hair loss and hair goals are personal. Here's what actually separates a real studio from a quick fix.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="icon">&#9878;</div>
+          <h3>Certified specialists</h3>
+          <p>Every consultant is a certified trichologist or licensed hair replacement specialist — not a salesperson working commission.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">&#10022;</div>
+          <h3>Premium materials only</h3>
+          <p>100% Remy human hair systems and extensions, sourced and matched to your natural density, texture, and color.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">&#9679;</div>
+          <h3>A plan built for your hair</h3>
+          <p>No package deals. Every client leaves the first visit with a written plan specific to their hair, scalp, and goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>Three paths, one consultation.</h2>
+        <p>Every service starts with the same free analysis — we recommend the path that fits your hair, not the one that's easiest to sell.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?auto=format&fit=crop&w=800&q=80" alt="Barber fitting a hair system in a modern studio" loading="lazy"></div>
+          <div class="body">
+            <h3>Hair Systems</h3>
+            <p>Custom, undetectable hair replacement systems for thinning or receding hair — matched to your exact density and growth pattern.</p>
+            <a href="#" class="service-link">See the process &rarr;</a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1634449571017-5fecfd26ad76?auto=format&fit=crop&w=800&q=80" alt="Stylist installing hair extensions" loading="lazy"></div>
+          <div class="body">
+            <h3>Hair Extensions</h3>
+            <p>Tape-in, weft, and micro-link extensions in 100% Remy hair, color-matched and cut in by a certified extension specialist.</p>
+            <a href="#" class="service-link">See the process &rarr;</a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1761931403663-050fbd8fb4c8?auto=format&fit=crop&w=800&q=80" alt="Specialist finishing a scalp and hair treatment" loading="lazy"></div>
+          <div class="body">
+            <h3>Hair Restoration Care</h3>
+            <p>Scalp analysis and treatment plans for thinning hair — a non-surgical program built to slow loss and support regrowth.</p>
+            <a href="#" class="service-link">See the process &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>The kind of work we do.</h2>
+        <p>A look at the studio and the styling work our specialists do daily. Full client galleries (with permission) are shared in consultation.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1707979577466-2d6109c68a45?auto=format&fit=crop&w=700&q=80" alt="Stylist working with a client on hair color matching" loading="lazy"></div>
+          <div class="cap">Color match consultation</div>
+        </div>
+        <div class="gallery-card">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1695527081848-1e46c06e6458?auto=format&fit=crop&w=700&q=80" alt="Client receiving a styling session" loading="lazy"></div>
+          <div class="cap">Styling session</div>
+        </div>
+        <div class="gallery-card">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1637777277337-f114350fb088?auto=format&fit=crop&w=700&q=80" alt="Aurea Hair Studio interior" loading="lazy"></div>
+          <div class="cap">Studio interior</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What clients say after the first visit.</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p>"I'd put this off for three years because I didn't want another sales pitch. The consultation was the opposite — they told me what wouldn't work for my hair, too."</p>
+          <div class="testi-who"><div class="testi-avatar"></div><div><strong>James R.</strong><span>Hair system client</span></div></div>
+        </div>
+        <div class="testi-card">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p>"My extensions have lasted twice as long as the last place I went. The color match was exact, and my stylist actually listened to what I wanted."</p>
+          <div class="testi-who"><div class="testi-avatar"></div><div><strong>Priya M.</strong><span>Extensions client</span></div></div>
+        </div>
+        <div class="testi-card">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p>"Six months into the restoration program and I finally have a part line back. They send me photos every visit so I can actually see progress."</p>
+          <div class="testi-who"><div class="testi-avatar"></div><div><strong>Daniel K.</strong><span>Restoration client</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strand" aria-hidden="true">
+    <svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0 17 C 150 2, 300 32, 450 17 S 750 2, 900 17 S 1150 32, 1200 17" stroke="#bd7c56" stroke-width="1.4" fill="none" opacity="0.6"/></svg>
+  </div>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The Process</span>
+        <h2>Five steps, every time.</h2>
+        <p>Same process whether you're here for a system, extensions, or a restoration plan — no shortcuts on the consultation.</p>
+      </div>
+      <div class="process-list">
+        <div class="process-step">
+          <div class="step-num">1</div>
+          <h3>Consultation</h3>
+          <p>A free, private conversation about your hair and your goals.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">2</div>
+          <h3>Analysis</h3>
+          <p>Scalp and hair analysis to understand what's actually happening.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">3</div>
+          <h3>Solution</h3>
+          <p>A written plan and price, matched to your density, texture, and color.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">4</div>
+          <h3>Treatment</h3>
+          <p>The fitting, install, or first treatment session itself.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">5</div>
+          <h3>Aftercare</h3>
+          <p>Ongoing maintenance visits and a care plan you actually follow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Before you book, you probably want to know...</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">Is the consultation actually free?<span class="plus">+</span></button>
+          <div class="faq-a">Yes — no cost, no obligation. You'll leave with a written recommendation whether or not you book treatment with us.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How long does a hair system last?<span class="plus">+</span></button>
+          <div class="faq-a">A well-maintained system typically lasts 4–6 months per unit with proper care, and most clients rotate two units for longevity.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Will extensions damage my natural hair?<span class="plus">+</span></button>
+          <div class="faq-a">Not when installed and maintained correctly. We assess your hair's health first and will decline an install method that isn't a good fit.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Is this confidential?<span class="plus">+</span></button>
+          <div class="faq-a">Completely. Consultations are private, one-on-one, and by appointment only — no walk-in traffic through treatment rooms.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do you offer payment plans?<span class="plus">+</span></button>
+          <div class="faq-a">Yes, financing is available for hair systems and restoration programs — details are covered during your consultation.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="book">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#cf9270;">Ready when you are</span>
+      <h2>Book your free, private consultation.</h2>
+      <p>No pressure, no packages pushed on you — just a plan built for your actual hair. Most clients are seen within a week.</p>
+      <div class="hero-ctas center" style="justify-content:center; margin-bottom:0;">
+        <a href="#" class="btn-primary">Book a Free Consultation &rarr;</a>
+        <a href="tel:+14045550172" class="btn-outline">Call (404) 555-0172</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C9 7 5 10 5 15a7 7 0 0014 0c0-5-4-8-7-13z" stroke="#26463b" stroke-width="1.4"/></svg>
+          Aurea Hair Studio
+        </a>
+        <p>A private studio for hair systems, restoration, and extensions in Atlanta.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#book">Book Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+14045550172">(404) 555-0172</a></li>
+          <li><a href="mailto:hello@aureahairstudio.com">hello@aureahairstudio.com</a></li>
+          <li><a href="#">88 Magnolia Court, Suite 3, Atlanta</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Aurea Hair Studio. All rights reserved.</span>
+      <span>Atlanta, GA</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#book" class="sticky-book">Book Consultation</a>
+
+<script>
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const panel = document.getElementById('mobilePanel');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = panel.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', isOpen);
+  });
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    panel.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // Before/after slider
+  const range = document.getElementById('baRange');
+  const after = document.getElementById('baAfter');
+  const handle = document.getElementById('baHandle');
+  function updateSlider(val){
+    after.style.clipPath = `inset(0 0 0 ${val}%)`;
+    handle.style.left = val + '%';
+  }
+  range.addEventListener('input', e => updateSlider(e.target.value));
+  updateSlider(50);
+
+  // Sticky book button hides near final CTA
+  const bookSection = document.getElementById('book');
+  const stickyBtn = document.querySelector('.sticky-book');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      stickyBtn.style.opacity = entry.isIntersecting ? '0' : '1';
+      stickyBtn.style.pointerEvents = entry.isIntersecting ? 'none' : 'auto';
+    });
+  }, { threshold: 0.3 });
+  observer.observe(bookSection);
+</script>
+
+</body>
+</html>
